@@ -3,7 +3,7 @@
 
 # JOSÉ HIPÓLITO
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Estudante+de+Desenvolvimento+de+Sistemas;Aprendendo+Python+e+Portugol;Explorando+o+mundo+da+tecnologia;Sempre+evoluindo." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Estudante+de+Desenvolvimento+de+Sistemas;Aprendendo+Python+e+Portugol." />
 
 **ESTUDANTE DE DESENVOLVIMENTO DE SISTEMAS**
 
@@ -11,7 +11,6 @@ EEEP Maria Carmem Vieira Moreira |  Maracanaú | Ceará
 
 <br>
 
-<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-00D9FF?style=for-the-badge&labelColor=0D1117"/>
 <img src="https://img.shields.io/badge/STATUS-LEARNING-217346?style=for-the-badge&labelColor=0D1117"/>
 
 </div>
@@ -32,7 +31,7 @@ Atualmente:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=light" />
 
 <br><br>
 
@@ -40,21 +39,6 @@ Atualmente:
 
 </div>
 
----
-
-## 03. Developer Dashboard
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jose-Hipolito&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true&custom_title=Minha%20atividade%20no%20GitHub" width="100%"/>
-
-</div>
-
-### Linguagens em destaque
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose-Hipolito&layout=donut-vertical&theme=transparent&hide_border=true&title_color=00d9ff&text_color=c9d1d9"/>
 
 </div>
 
@@ -74,12 +58,5 @@ Atualmente:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=2000&color=00D9FF&center=true&vCenter=true&width=500&lines=LEARN.+BUILD.+IMPROVE.+REPEAT." />
-
-<br><br>
-
-**EST. 2026 | ALWAYS IN DEVELOPMENT**
-
-<sub>Transformando aprendizado em conhecimento e ideias em código.</sub>
-
-</div>
+<div align="center">
+  <h3><code>"Simplicity is the ultimate sophistication." - Leonardo da Vinci</code></h3>
