@@ -3,7 +3,6 @@
 
 # JOSÉ HIPÓLITO
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Estudante+de+Desenvolvimento+de+Sistemas;Aprendendo+Python+e+Portugol." />
 
 **ESTUDANTE DE DESENVOLVIMENTO DE SISTEMAS**
 
